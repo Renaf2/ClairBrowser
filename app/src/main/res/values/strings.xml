@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Clair</string>
+    <string name="url_hint">Rechercher ou saisir une adresse</string>
+    <string name="menu_description">Menu</string>
+    <string name="back">Retour</string>
+
+    <string name="menu_back">Précédent</string>
+    <string name="menu_forward">Suivant</string>
+    <string name="menu_reload">Actualiser</string>
+    <string name="menu_stop">Arrêter</string>
+    <string name="menu_home">Page d’accueil</string>
+    <string name="menu_ublock">uBlock Origin</string>
+    <string name="menu_desktop">Version ordinateur</string>
+    <string name="menu_share">Partager</string>
+    <string name="menu_settings">Paramètres</string>
+    <string name="blocked_count">Bloqués sur cette page : %1$s</string>
+    <string name="blocked_none">aucun</string>
+    <string name="share_title">Partager l’adresse</string>
+    <string name="download_started">Téléchargement : %1$s</string>
+    <string name="ublock_missing">uBlock Origin n’est pas installé (voir README, étape 2). Aucune publicité n’est bloquée.</string>
+    <string name="engine_crashed">La page a cessé de répondre.</string>
+
+    <string name="settings_title">Paramètres</string>
+    <string name="cat_search">Recherche</string>
+    <string name="pref_engine">Moteur de recherche</string>
+
+    <string name="cat_blocking">Blocage</string>
+    <string name="pref_block_popups">Bloquer pop-ups et nouvelles fenêtres</string>
+    <string name="pref_block_popups_summary">Aucun nouvel onglet ni nouvelle fenêtre. Un lien « nouvel onglet » s’ouvre dans l’onglet actuel.</string>
+    <string name="pref_block_redirects">Bloquer les redirections automatiques</string>
+    <string name="pref_block_redirects_summary">Empêche une page de vous envoyer seule vers un autre site.</string>
+    <string name="pref_ublock_info">Publicités et traceurs : uBlock Origin</string>
+    <string name="pref_ublock_info_summary">Réglages et listes de filtres : menu ⋮ › uBlock Origin, puis l’icône des paramètres.</string>
+
+    <string name="cat_privacy">Confidentialité</string>
+    <string name="pref_cookies">Bloquer les cookies tiers</string>
+    <string name="pref_cookies_summary">Seuls les cookies du site visité sont acceptés.</string>
+    <string name="pref_https_only">HTTPS uniquement</string>
+    <string name="pref_https_only_summary">Refuse les connexions non chiffrées.</string>
+    <string name="pref_clear_on_exit">Tout effacer à la fermeture</string>
+    <string name="pref_clear_on_exit_summary">Cookies, cache et données des sites supprimés quand vous quittez l’application.</string>
+    <string name="pref_clear_now">Effacer les données maintenant</string>
+    <string name="pref_clear_now_summary">Cookies, cache et stockage des sites.</string>
+    <string name="clear_done">Données effacées</string>
+
+    <string name="cat_display">Affichage</string>
+    <string name="pref_theme">Thème</string>
+    <string name="pref_text_size">Taille du texte</string>
+    <string name="pref_bar_bottom">Barre d’adresse en bas</string>
+
+    <string name="cat_content">Contenu</string>
+    <string name="pref_js">JavaScript</string>
+    <string name="pref_js_summary">Le désactiver est plus sûr et plus rapide, mais casse de nombreux sites.</string>
+
+    <string name="cat_about">À propos</string>
+    <string name="pref_about">Clair 2.0</string>
+    <string name="pref_about_summary">Moteur Gecko (Firefox) + uBlock Origin. Aucune collecte de données, aucune IA.</string>
+</resources>

@@ -1,4 +1,4 @@
-# ClairBrowser 2.0 — navigateur Android minimaliste (GeckoView + uBlock Origin)
+# Clair 2.0 — navigateur Android minimaliste (GeckoView + uBlock Origin)
 
 Page blanche, une barre de recherche, aucune publicité, aucune collecte de données, aucune IA.
 Moteur : **GeckoView** (le moteur de Firefox). Blocage : **uBlock Origin**, le vrai, embarqué dans l'application.
@@ -62,22 +62,6 @@ l'interrupteur par site), puis l'icône des paramètres pour le tableau de bord 
 - Le popup de uBlock Origin est affiché dans une fenêtre superposée ; c'est la partie la plus susceptible de
   demander un ajustement selon la version de GeckoView (voir `ExtensionManager.kt` et `MainActivity.showPopup`).
 
-## Dépannage (pièges déjà rencontrés)
-
-- **L'application se ferme seule après quelques secondes** : le moteur ne doit être créé que dans le processus
-  principal. `ClairApp.onCreate()` commence par `if (getProcessName() != packageName) return` ; ne pas l'enlever
-  (Android exécute `onCreate()` aussi dans les processus enfants de Gecko).
-- **« uBlock Origin n'est pas installé » / erreur `Addon must include an id`** : le dossier `assets/ublock/` doit
-  contenir la version **Firefox** (`uBlock0_<version>.firefox.signed.xpi`), pas la version Chrome/Chromium.
-  Test rapide : `manifest.json` contient `browser_specific_settings` et la permission `menus` (pas `contextMenus`).
-  Le plus sûr est de passer par `fetch-ublock.ps1` / `fetch-ublock.sh`, qui téléchargent la bonne archive.
-- **Popup de uBlock blanc** : en général l'extension n'a pas démarré (mauvaise version, voir ci-dessus). Les erreurs
-  JavaScript des extensions sont visibles dans Logcat avec le filtre `tag:GeckoConsole`
-  (`consoleOutput(true)` dans `ClairApp.kt` ; à retirer pour une version finale).
-- **Popup qui clignote** : `ExtensionManager.openPopup()` réutilise le popup déjà ouvert au lieu d'en recréer un.
-- Les erreurs `Native manifests are not supported on android` et `Unknown localization message` dans Logcat sont
-  sans conséquence.
-
 ## Structure
 
 ```
@@ -87,6 +71,6 @@ app/src/main/java/app/clair/browser/
   ExtensionManager.kt  installation de uBlock Origin (extension intégrée)
   SettingsActivity.kt  écran des paramètres
   Prefs.kt, DataCleaner.kt
-app/src/main/assets/ublock/   (rempli par fetch-ublock.ps1 / fetch-ublock.sh)
+app/src/main/assets/ublock/   (rempli par fetch-ublock.sh)
 fetch-ublock.sh
 ```

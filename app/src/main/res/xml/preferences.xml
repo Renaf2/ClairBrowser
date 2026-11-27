@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory app:title="@string/cat_search">
+        <ListPreference
+            app:defaultValue="duckduckgo"
+            app:entries="@array/engine_names"
+            app:entryValues="@array/engine_values"
+            app:key="search_engine"
+            app:title="@string/pref_engine"
+            app:useSimpleSummaryProvider="true" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="@string/cat_blocking">
+        <Preference
+            app:key="ublock_info"
+            app:selectable="false"
+            app:summary="@string/pref_ublock_info_summary"
+            app:title="@string/pref_ublock_info" />
+        <SwitchPreferenceCompat
+            app:defaultValue="true"
+            app:key="block_popups"
+            app:summary="@string/pref_block_popups_summary"
+            app:title="@string/pref_block_popups" />
+        <SwitchPreferenceCompat
+            app:defaultValue="true"
+            app:key="block_redirects"
+            app:summary="@string/pref_block_redirects_summary"
+            app:title="@string/pref_block_redirects" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="@string/cat_privacy">
+        <SwitchPreferenceCompat
+            app:defaultValue="true"
+            app:key="block_third_party_cookies"
+            app:summary="@string/pref_cookies_summary"
+            app:title="@string/pref_cookies" />
+        <SwitchPreferenceCompat
+            app:defaultValue="true"
+            app:key="https_only"
+            app:summary="@string/pref_https_only_summary"
+            app:title="@string/pref_https_only" />
+        <SwitchPreferenceCompat
+            app:defaultValue="false"
+            app:key="clear_on_exit"
+            app:summary="@string/pref_clear_on_exit_summary"
+            app:title="@string/pref_clear_on_exit" />
+        <Preference
+            app:key="clear_now"
+            app:summary="@string/pref_clear_now_summary"
+            app:title="@string/pref_clear_now" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="@string/cat_display">
+        <ListPreference
+            app:defaultValue="system"
+            app:entries="@array/theme_names"
+            app:entryValues="@array/theme_values"
+            app:key="theme"
+            app:title="@string/pref_theme"
+            app:useSimpleSummaryProvider="true" />
+        <ListPreference
+            app:defaultValue="100"
+            app:entries="@array/text_size_names"
+            app:entryValues="@array/text_size_values"
+            app:key="text_size"
+            app:title="@string/pref_text_size"
+            app:useSimpleSummaryProvider="true" />
+        <SwitchPreferenceCompat
+            app:defaultValue="false"
+            app:key="bar_bottom"
+            app:title="@string/pref_bar_bottom" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="@string/cat_content">
+        <SwitchPreferenceCompat
+            app:defaultValue="true"
+            app:key="javascript"
+            app:summary="@string/pref_js_summary"
+            app:title="@string/pref_js" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="@string/cat_about">
+        <Preference
+            app:key="about"
+            app:selectable="false"
+            app:summary="@string/pref_about_summary"
+            app:title="@string/pref_about" />
+    </PreferenceCategory>
+</PreferenceScreen>

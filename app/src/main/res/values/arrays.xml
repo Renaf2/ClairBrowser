@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="engine_names">
+        <item>DuckDuckGo</item>
+        <item>Qwant</item>
+        <item>Startpage</item>
+        <item>Brave Search</item>
+        <item>Ecosia</item>
+        <item>Mojeek</item>
+    </string-array>
+    <string-array name="engine_values">
+        <item>duckduckgo</item>
+        <item>qwant</item>
+        <item>startpage</item>
+        <item>brave</item>
+        <item>ecosia</item>
+        <item>mojeek</item>
+    </string-array>
+
+    <string-array name="theme_names">
+        <item>Système</item>
+        <item>Clair</item>
+        <item>Sombre</item>
+    </string-array>
+    <string-array name="theme_values">
+        <item>system</item>
+        <item>light</item>
+        <item>dark</item>
+    </string-array>
+
+    <string-array name="text_size_names">
+        <item>Petit (85 %)</item>
+        <item>Normal (100 %)</item>
+        <item>Grand (120 %)</item>
+        <item>Très grand (150 %)</item>
+    </string-array>
+    <string-array name="text_size_values">
+        <item>85</item>
+        <item>100</item>
+        <item>120</item>
+        <item>150</item>
+    </string-array>
+</resources>

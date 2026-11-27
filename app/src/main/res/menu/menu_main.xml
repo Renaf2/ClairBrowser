@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/action_blocked"
+        android:enabled="false"
+        android:title="@string/blocked_count" />
+    <item
+        android:id="@+id/action_ublock"
+        android:title="@string/menu_ublock" />
+    <item
+        android:id="@+id/action_back"
+        android:title="@string/menu_back" />
+    <item
+        android:id="@+id/action_forward"
+        android:title="@string/menu_forward" />
+    <item
+        android:id="@+id/action_reload"
+        android:title="@string/menu_reload" />
+    <item
+        android:id="@+id/action_home"
+        android:title="@string/menu_home" />
+    <item
+        android:id="@+id/action_desktop"
+        android:checkable="true"
+        android:title="@string/menu_desktop" />
+    <item
+        android:id="@+id/action_share"
+        android:title="@string/menu_share" />
+    <item
+        android:id="@+id/action_settings"
+        android:title="@string/menu_settings" />
+</menu>
